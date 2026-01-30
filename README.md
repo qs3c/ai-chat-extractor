@@ -1,5 +1,7 @@
 # AI Chat Extractor
 
+English | [中文](README_zh.md)
+
 A universal tool for extracting conversations from AI CLI tools.
 
 ## Supported AI Tools
@@ -15,7 +17,7 @@ A universal tool for extracting conversations from AI CLI tools.
 
 ```bash
 # From source
-git clone https://github.com/yourusername/ai-chat-extractor.git
+git clone https://github.com/qs3c/ai-chat-extractor.git
 cd ai-chat-extractor
 pip install -e .
 
@@ -94,7 +96,7 @@ Only the following data can be extracted:
 
 ```bash
 # Clone and install in development mode
-git clone https://github.com/yourusername/ai-chat-extractor.git
+git clone https://github.com/qs3c/ai-chat-extractor.git
 cd ai-chat-extractor
 pip install -e .
 
